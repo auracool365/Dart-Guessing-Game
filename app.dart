@@ -12,6 +12,9 @@ void guessTheNumber(rangeNumber) {
   while (true) {
     // (guessedNumber != numberToGuess) also works
 
+    // Keep track of the number of attempts
+    attempts++; 
+
     // Read user input
     stdout.write('Enter your guess: ');
     String? userInput = stdin.readLineSync();
@@ -36,9 +39,6 @@ void guessTheNumber(rangeNumber) {
       print('Congratulations! You guessed the number!');
       break;
     }
-
-    // Keep track of the number of attempts
-    attempts++;
   }
   print('You took $attempts attempts to guess the number.');
 }
